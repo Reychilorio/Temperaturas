@@ -1,9 +1,9 @@
  <?php
 
 $host = "localhost";
-$user = "root";
+$user = "user23060323";
 $pass = "root1234";
-$db = "temperaturas";
+$db = "temperaturas056";
 
 $conn = new mysqli($host, $user, $pass, $db);
 

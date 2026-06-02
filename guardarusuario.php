@@ -2,8 +2,8 @@
 
 date_default_timezone_set('America/Mazatlan');
 
-$dsn = 'mysql:host=localhost;dbname=temperaturas';
-$username = 'root';
+$dsn = 'mysql:host=localhost;dbname=temperaturas056';
+$username = 'user23060323';
 $password = 'root1234';
 $options = [
     PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
